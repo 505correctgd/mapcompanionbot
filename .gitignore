@@ -1,0 +1,9 @@
+# Secret files
+secretsdontlook.txt
+
+# Mac system
+.DS_Store
+
+# Python cache folders
+__pycache__/
+venv/secretsdontlook.txt
